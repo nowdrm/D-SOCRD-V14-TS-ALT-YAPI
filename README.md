@@ -1,21 +1,21 @@
 # Discord Bot Pack
 
-Bu repo, Discord.js v14 + TypeScript ile hazırlanmış üç ayrı bot içerir:
+This repository contains three Discord.js v14 + TypeScript bots:
 
-- `SHİELD`: guard ve güvenlik botu
-- `MOD`: moderasyon botu
-- `REGİSTER`: kayıt/rol panel botu
+- `SHIELD`: guard and security bot
+- `MOD`: moderation bot
+- `REGISTER`: registration and role panel bot
 
-## Kurulum
+## Setup
 
-1. İstediğin bot klasörüne gir.
-2. `.env.example` dosyasını `.env` olarak kopyala.
-3. Gerekli alanları doldur.
-4. `npm install`
-5. `npm run build`
-6. `npm start`
+1. Open the bot folder you want to run.
+2. Copy `.env.example` to `.env`.
+3. Fill in the required values.
+4. Run `npm install`.
+5. Run `npm run build`.
+6. Run `npm start`.
 
-## Notlar
+## Notes
 
-- Repo public paylaşım için temizlenmiştir; gerçek token, kullanıcı ID ve sunucu verileri dahil edilmez.
-- Runtime sırasında oluşan `data/*.json`, `dist`, `node_modules` ve `.env` dosyaları Git'e dahil edilmez.
+- This repo was cleaned for public release. Real tokens, user IDs, and server data are not included.
+- Runtime files such as `data/*.json`, `dist`, `node_modules`, and `.env` are ignored by Git.
